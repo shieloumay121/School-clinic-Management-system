@@ -1,0 +1,1 @@
+# School-clinic-Management-system
